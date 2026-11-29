@@ -57,19 +57,32 @@ Notes:
 
 Check out docs in [picohive-firmware](https://github.com/AdrianCX/picohive-firmware)
 
-# How to build one
+# Part List
 
 About 30€ for the red/black/white version, 45€ for the 7 colour one, plus printing (see 4.2):
 
 | Part | Price |
 |---|---|
-| E-ink panel option 1: 5.83" black/white/red (648x480) | 14$ |
-| E-ink panel option 2: 5.65" 7 colour (600x448)| 29$ |
+| [E-ink panel option 1: 5.83" black/white/red (648x480)](https://xsrupb.com/index.php?route=product/product&product_id=204&search=5.83) | 14$ |
+| [E-ink panel option 2: 5.65" 7 colour (600x448)](https://xsrupb.com/index.php?route=product/product&product_id=256&search=5.65)| 29$ |
 | Raspberry Pi Pico 2 W | 9€ |
-| ePaper breakout board for XIAO | 5€ |
+| Custom PCB (pcb folder/jlcpcb) | 4.6€ |
+| OR: ePaper breakout board for XIAO | 5€ |
 | 4xAA battery holder with wires (NiMH rechargeables) | - |
 | 3 push buttons, some wire | - |
 | 3D printed frame, back and supports | - |
+
+For the PCB you can buy a breakout board and attach wires or you can use the PicoW PCB hat files from 'pcb' folder to order some assembled from jlcpcb
+
+# PCB
+
+![PCB](docs/pictures/05_pcb.jpg)
+
+Kicad files are in: pcb/, to order some, use the files in pcb/jlcpcb
+- Upload the gerbers file
+- Choose LeadFree HASL (to allow economic assembly) and a color for the PCB
+- PCB Assembly - economic, everything else default
+- On assembly page - upload the other two files and you're ready
 
 The holders plug into holes in the support, it all comes together without any screws. Use some superglue or tape and you're set.
 If you need to adjust parts check out stl/scad folder - openscad is awesome
